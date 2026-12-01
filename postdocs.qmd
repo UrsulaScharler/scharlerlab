@@ -44,62 +44,174 @@ Katrin Tirok. Post-doc. Modelling of plankton dynamics in St. Lucia. U. Scharler
 
 Morag Ayers. Post-doc. Robustness of networks and ecosystems. U. Scharler.
 
+Dr Tinotenda Mangadze. Post-doc. Estuarine responses to global change scenarios. U.Scharler.
+
+Dr Hanlie Malherbe. Post-doc. Land-use change impacts on estuaries. U. Scharler.
+
+Charles Faseyi (UCT). Benthic engineers and network modelling. U. Scharler.
+
+H. Malherbe. Global change in estuaries – catchment impacts on estuarine ecosystems. U. Scharler. 
+
+T. Mangadze. Global change in estuaries – invertebrate biota as indicators. U. Scharler.
+
+
+
 ## PhD
 
-Kendyl le Roux. PhD. Energy flows in coastal marine ecosystems. Supervisors: U. Scharler, D. Glassom
+Kendyl le Roux. Energy flows in coastal marine ecosystems. Supervisors: U. Scharler, D. Glassom
 
-Reinhardt Scholtz. PhD. Geostatistical Analysis of Integrated Ecosystem Monitoring Data. Supervisors: G Kiker (University of Florida), U. Scharler, H. Mwambi (UKZN).
+Reinhardt Scholtz. Geostatistical Analysis of Integrated Ecosystem Monitoring Data. Supervisors: G Kiker (University of Florida), U. Scharler, H. Mwambi (UKZN).
 
-Kelly Ortega-Cisneros. PhD. Estuarine ecosystem function. Supervisors: U. Scharler, A. Whitfield (SAIAB).
+Kelly Ortega-Cisneros. Estuarine ecosystem function. Supervisors: U. Scharler, A. Whitfield (SAIAB).
 
-Ntuthuko Masikane. PhD. Development of a sediment toxicity test with an endemic amphipod. Supervisors: B. Newman (CSIR), U. Scharler.
+Ntuthuko Masikane. Development of a sediment toxicity test with an endemic amphipod. Supervisors: B. Newman (CSIR), U. Scharler.
 
-Robynne Chrystal. PhD. Hydrodynamics and network analysis of St. Lucia. Supervisors: D. Stretch, U. Scharler.
+Robynne Chrystal. Hydrodynamics and network analysis of St. Lucia. Supervisors: D. Stretch, U. Scharler.
 
-Morag Ayers. PhD. Ecosystem modelling of the Natal Bight. Supervisor: U. Scharler.
+Morag Ayers. Ecosystem modelling of the Natal Bight. Supervisor: U. Scharler.
+
+Gemma Gerber. Global change in estuaries investigated through ecosystem models. Supervisor: U. Scharler.
+
+Ben Brooker. System limits in estuaries. Supervisor: U. Scharler.
+
+Fru A Nche-Fambo. Microplankton dynamics in relation to freshwater input and pollution. Supervisor: U. Scharler.
+
+E Vermeulen (NMU). Applying systems analysis to support marine spatial planning in Algoa Bay, South Africa. 
 
 ## MSc
 
-Amy Shurety. MSc. Resilience in ecosystems. Supervisor: U. Scharler
+Amy Shurety. Resilience in ecosystems. Supervisor: U. Scharler
 
-Kajal Lechman. MSc. the role of zooplankton in the Mdloti estuarine ecosystem. Supervisor(s): Dr. U. Scharler, Dr. H. Jerling (University of Zululand).
+Kajal Lechman. the role of zooplankton in the Mdloti estuarine ecosystem. Supervisor(s): Dr. U. Scharler, Dr. H. Jerling (University of Zululand).
 
-Madonna Vezi. MSc. Phosphorus distribution in estuarine food webs. Supervisor: U. Scharler.
+Madonna Vezi. Phosphorus distribution in estuarine food webs. Supervisor: U. Scharler.
 
-Fru A Nche-Fambo. MSc. Microplankton dynamics in St. Lucia. Supervisors: U. Scharler, K. Tirok.
+Fru A Nche-Fambo. Microplankton dynamics in St. Lucia. Supervisors: U. Scharler, K. Tirok.
 
-Travis Kunnen. MSc. Bacteria biomass and productivity in the Natal Bight. Supervisors: D. Muir, U. Scharler.
+Travis Kunnen. Bacteria biomass and productivity in the Natal Bight. Supervisors: D. Muir, U. Scharler.
 
-Elisa Inguane-Vicente. MSc. Aquaculture in the South west Indian Ocean region. Supervisors: U. Scharler, J. Sara.
+Elisa Inguane-Vicente. Aquaculture in the South west Indian Ocean region. Supervisors: U. Scharler, J. Sara.
 
-Vuyiswa Radebe. MSc. Coastal Dune activities. Supervisors: U. Scharler, J. Harris (EKZN Wildlife).
+Vuyiswa Radebe. Coastal Dune activities. Supervisors: U. Scharler, J. Harris (EKZN Wildlife).
+
+Abigail Rohde. Modelling of the ecological role of submarine canyon heads off the east coast of South Africa. Supervisor: U. Scharler.
+
+Shanice Ramanooj. Spatial ecology of sharks around submarine canyons on the east coast of South Africa. Supervisor: M. Dicken (KZN Sharks Board), U. Scharler.
+
+Karabo Thema. Spatial differences in ecosystem function, a modelling study. Supervisor: U. Scharler. 
+
+Dikarabo Rafedile (aka Fifi). Resilience of mesozooplankton communitites in estuaries. Supervisor: U. Scharler, H. Jerling (UniZulu). 
+
+Andile Nkosi. Resilience of benthic communitites in estuaries. Supervisor: U. Scharler, F. MacKay (ORI).
+
+Thembeka Radebe. Variability of estuarine macrozoobenthos communities. Supervisor: U. Scharler.  
+
+Dane Garvie. The role of zooplankton in the Mlalazi estuarine ecosystem. Supervisor(s): Dr. U. Scharler, Dr. H. Jerling (University of Zululand).
+
+L. Sampaio. Chondrichthyan diversity of Sodwana Bay. 
+
+T. Kunnen. Bacteria biomass and productivity in the Natal Bight. 
+
+E. Inguane-Vincente. Aquaculture in the South west Indian Ocean region. 
+
+Kajal Lechman. Describing, quantifying and modelling the zooplankton community of the Mdloti estuary. Co-supervised with UniZulu.
+
 
 ## BSc (Honours)
 
-Natalie dos Santos. Bsc(Honours). Nest temperatures and predicted sex ratios of South African loggerhead turtles (*Caretta caretta*). Supervisors: U. Scharler, R Nel (NMU).
+Minenhle Motha. Temporal variation in fish community composition and diversity in the uThukela Bank, KwaZulu-Natal, South Africa.
 
-Nomfundo Hlambisa. Bsc (Honours). Environmental variability impacts on abundance of dominant estuarine zooplankton at uMlalazi Estuary, KwaZulu-Natal. Supervisor: U. Scharler
+Nidar Naicker. Habitat association of two nereid polychaete species in South African estuaries
 
-Melissa Ewels. BSc (Honours). Influence of the Thukela River on the Thukela Bank. Supervisor: U. Scharler
+Xabiso Khalishwayo. Habitat association of select estuarine invertebrates. 
 
-Abigail Rohde. BSc (Honours). Meiofauna communities in the Mlalazi estuary. Supervisor: U Scharler.
+Nwabisa Msingaphantsi. Network models of uMalalzi Estuary. 
 
-Khutso Ramalepe. BSc (Honours). Microplankton community structure in the Mdloti estuary. Supervisor: U. Scharler
+Muhammad Ally. Habitat association of selected KwaZulu-Natal estuarine invertebrates. 
 
-Senine Naidoo. BSc (Honours). Biomass and productivity pyramids of food webs. Supervisor: U. Scharler
+L. Ndaba. Role of life-history traits and environmental variables in structuring zooplankton communities in uMdloti Estuary.
 
-Corrine Joseph.BSc (Honours). Catches of target and bycatch species in the Zinkwazi and Blythedale bather protection nets of the KwaZulu-Natal Sharks Board from 1978 - 2014. Supervisors: U. Scharler, M. Dicken (KZN Sharks Board).
+V. Dlamini. The Ecosystem Function of the UMlalazi Estuary during Drought and Non-drought conditions. 
 
-Kajal Lechman. BSc (Honours). Modelling the impact of changes in riverflow of the Thukela on the Thukela Bank ecosystem. Supervisors: U. Scharler.
+A. Gambushe. Is the meiofauna community composition and density impacted by drought in uMdloti and uMlalazi estuaries? 
 
-Dane CD Garvie. BSc (Honours). Variability and stability of estuarine zooplankton. Supervisors: U. Scharler, H. Jerling (University of Zululand).
+P. Msimanga. The short-term changes in ecosystem functioning of uMdloti Estuary following a sewage spill: Assessed by Linear Inverse Modelling (LIM) and Ecological Network Analysis (ENA).
 
-Divesh Sookdeo. BSc (Honours). Resuspension of plankton in Lake St. Lucia. Supervisors: U. Scharler, Dr. K. Tirok.
+Natalie dos Santos. Nest temperatures and predicted sex ratios of South African loggerhead turtles (*Caretta caretta*). Supervisors: U. Scharler, R Nel (NMU).
 
-Snethemba Kunene. BSc (Honours). Plankton biomass distribution in estuaries. Supervisor: U. Scharler.
+Nomfundo Hlambisa. Environmental variability impacts on abundance of dominant estuarine zooplankton at uMlalazi Estuary, KwaZulu-Natal. Supervisor: U. Scharler
 
-Ropa Moyo. BSc (Honours). Microplankton abundance and biomass in the Natal Bight. Supervisor: U. Scharler.
+Melissa Ewels. Influence of the Thukela River on the Thukela Bank. Supervisor: U. Scharler
 
-Kendyl le Roux. BSc (Honours). Macrobenthos community distribution in Mhlanga. Supervisors: F. MacKay (Oceanographic Research Institute), U. Scharler.
+Abigail Rohde. Meiofauna communities in the Mlalazi estuary. Supervisor: U Scharler.
 
-Keren Worlock. BSc (Honours). Macrobenthos biomass distribution in Mhlanga. Supervisors: U. Scharler, F. MacKay (Oceanographic Research Institute).
+Khutso Ramalepe. Microplankton community structure in the Mdloti estuary. Supervisor: U. Scharler
+
+Senine Naidoo. Biomass and productivity pyramids of food webs. Supervisor: U. Scharler
+
+Corrine Joseph. Catches of target and bycatch species in the Zinkwazi and Blythedale bather protection nets of the KwaZulu-Natal Sharks Board from 1978 - 2014. Supervisors: U. Scharler, M. Dicken (KZN Sharks Board).
+
+Kajal Lechman. Modelling the impact of changes in riverflow of the Thukela on the Thukela Bank ecosystem. Supervisors: U. Scharler.
+
+Dane CD Garvie. Variability and stability of estuarine zooplankton. Supervisors: U. Scharler, H. Jerling (University of Zululand).
+
+Divesh Sookdeo. Resuspension of plankton in Lake St. Lucia. Supervisors: U. Scharler, Dr. K. Tirok.
+
+Snethemba Kunene. Plankton biomass distribution in estuaries. Supervisor: U. Scharler.
+
+Ropa Moyo. Microplankton abundance and biomass in the Natal Bight. Supervisor: U. Scharler.
+
+Kendyl le Roux. Macrobenthos community distribution in Mhlanga. Supervisors: F. MacKay (Oceanographic Research Institute), U. Scharler.
+
+Keren Worlock. Macrobenthos biomass distribution in Mhlanga. Supervisors: U. Scharler, F. MacKay (Oceanographic Research Institute).
+
+## Past Student Assistants
+
+Gerber, G. Research Assistant. 2024. Ecosystem modelling.
+
+Rohde, A. Research Assistant. 2023. Food webs. 
+
+Nkosi, A. Research Assistant. 2022/2023. Estuarine macrobenthos. 
+
+Lechman, K. Research Assistant. 2021. Estuarine zooplankton, systems analysis.
+
+Petre, A. Research Assistant. 2020/2021. Estuarine meiofauna. 
+
+Chabannes, F (University of Brest, France). Intern. 2019. Data analysis and machine learning. 
+
+Peter, S. Lab assistant, meiofauna. NRF Intern. 2018. 
+
+Mahabir, R. Assistant R programmer. 2017. 
+
+Naidoo, D. Lab assistant macrobenthos, microplankton. 2017. 
+
+Ramalepe, K. Assistance with invertebrate and microplankton samples. 2016-2017. 
+
+Rafedile, K. Assistance with physiological experiments and bacteria counts. 2016. 
+
+Joseph, C. Assistance with invertebrate and abiotic sample analysis, and data management. 2015/2016.
+
+Ramalepe, K. Assistance with invertebrate sample analysis. Ad-hoc. 2014, 2015, 2016. 
+
+Songo, A. Assistance with phosphorus and microplankton analysis. 2011/2012.
+
+Kunene, S. Zooplankton of the Mpenjati and Mlalazi estuaries. 2011/2012.
+
+Smit, K. Zooplankton of the Mpenjati and Mlalazi estuaries. 2011. 
+
+Myende, M. Databasing of literature. 2009/2010.
+
+Pillay, K. Databasing of estuarine and oceanic microplankton species. 2009.
+
+Burian, A (University of Vienna, Austria). Mesozoo- and microplankton plankton of estuaries. Intern. 2009.
+
+Khumalo, M. Bacteria counts for the Natal Bight. 2008/2009.
+
+Vilakazi, S. Extract food web data from literature and formatting of data for use in network analysis software. 2008/2009.
+
+Sibiya, N. Microplankton identification and distribution of the KwaZulu-Natal near-shore environment, South Africa. 2008/2009.
+
+Khan, N. Microplankton identification and distribution selected temporarily open/closed Kwa-Zulu Natal estuaries, South Africa. 2008 - 2009. 
+
+
+
