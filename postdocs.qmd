@@ -22,11 +22,11 @@ If you are interested in any of the above topics, contact us. Please note this i
 
 |                          |                                                                                                                                                                               |
 |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](imaPicture_Gabriel.png)     | Dr Gabriel Akoko Juma. Post-doctoral Fellow.                                                                            |
-| ![](imaPicture_Jahnavi.png)  | Jahnavi Persadh. PhD candidate.                                             |
-| ![](imaPicture_Muhammad.png)  | Muhammad Ally. MSc candidate. Habitat association of selected macrozoobenthic species in KwaZulu-Natal, South Africa. Supervisor: U. Scharler                          |
-| ![](imaPicture_Alayna.png)  | Alayna Naidu. MSc candidate. Ecological network comparisons between drought and non-drought period in uMdloti Estuary. Supervisor: U. Scharler. |
-| ![](imaPicture_Svenja.png)    | Svenja Burth. MSc candidate. Zonal and seasonal dynamics of zooplankton community structure along the River-Ocean-Continuum of the uThukela River. Supervisor: U. Scharler, G. Juma. |
+| ![](images/Picture_Gabriel.png)     | Dr Gabriel Akoko Juma. Post-doctoral Fellow.                                                                            |
+| ![](images/Picture_Jahnavi.png)  | Jahnavi Persadh. PhD candidate.                                             |
+| ![](images/Picture_Muhammad.png)  | Muhammad Ally. MSc candidate. Habitat association of selected macrozoobenthic species in KwaZulu-Natal, South Africa. Supervisor: U. Scharler                          |
+| ![](images/Picture_Alayna.png)  | Alayna Naidu. MSc candidate. Ecological network comparisons between drought and non-drought period in uMdloti Estuary. Supervisor: U. Scharler. |
+| ![](images/Picture_Svenja.png)    | Svenja Burth. MSc candidate. Zonal and seasonal dynamics of zooplankton community structure along the River-Ocean-Continuum of the uThukela River. Supervisor: U. Scharler, G. Juma. |
                                         |
 
 
