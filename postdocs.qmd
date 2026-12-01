@@ -22,19 +22,13 @@ If you are interested in any of the above topics, contact us. Please note this i
 
 |                          |                                                                                                                                                                               |
 |--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](images/Tino.png)     | Dr Tinotenda Mangadze. Post-doctoral Fellow. Estuarine responses to global change scenarios.                                                                                  |
-| ![](images/Hanlie1.png)  | Dr Hanlie Malherbe. Post-doctoral Fellow. Land-use change impacts on estuaries.                                                                                               |
-| ![](images/canyon4.png)  | Abigail Rohde. MSc candidate. Modelling of the ecological role of submarine canyon heads off the east coast of South Africa. Supervisor: U. Scharler                          |
-| ![](images/sharks1.png)  | Shanice Ramanooj. MSc candidate. Spatial ecology of sharks around submarine canyons on the east coast of South Africa. Supervisor: M. Dicken (KZN Sharks Board), U. Scharler. |
-| ![](images/Gemma.png)    | Gemma Gerber. PhD candidate. Global change in estuaries investigated through ecosystem models. Supervisor: U. Scharler.                                                       |
-| ![](images/Karabo3.png)  | Karabo Thema. MSc candidate. Spatial differences in ecosystem function, a modelling study. Supervisor: U. Scharler.                                                           |
-| ![](images/Fifi4.png)    | Dikarabo Rafedile (aka Fifi). MSc candidate. Resilience of mesozooplankton communitites in estuaries. Supervisor: U. Scharler, H. Jerling (UniZulu).                          |
-| ![](images/Andile2.png)  | Andile Nkosi. MSc candidate. Resilience of benthic communitites in estuaries. Supervisor: U. Scharler, F. MacKay (ORI).                                                       |
-| ![](images/Ben.png)      | Ben Brooker. PhD candidate. System limits in estuaries. Supervisor: U. Scharler.                                                                                              |
-| ![](images/Fru.png)      | Fru A Nche-Fambo. PhD candidate. Microplankton dynamics in relation to freshwater input and pollution. Supervisor: U. Scharler.                                               |
-| ![](images/Thembeka.png) | Thembeka Radebe. MSc candidate. Variability of estuarine macrozoobenthos communities. Supervisor: U. Scharler.                                                                |
-| ![](images/Dane.png)     | Dane Garvie. MSc candidate. The role of zooplankton in the Mlalazi estuarine ecosystem. Supervisor(s): Dr. U. Scharler, Dr. H. Jerling (University of Zululand).              |
-| ![](images/Kajal.png)    | Kajal Lechman. MSc. Research Assistant.                                                                                                                                       |
+| ![](imaPicture_Gabriel.png.png)     | Dr Gabriel Akoko Juma. Post-doctoral Fellow.                                                                            |
+| ![](imaPicture_Jahnavi.png.png)  | Jahnavi Persadh. PhD candidate.                                             |
+| ![](imaPicture_Muhammad.png.png)  | Muhammad Ally. MSc candidate. Habitat association of selected macrozoobenthic species in KwaZulu-Natal, South Africa. Supervisor: U. Scharler                          |
+| ![](imaPicture_Alayna.png.png)  | Alayna Naidu. MSc candidate. Ecological network comparisons between drought and non-drought period in uMdloti Estuary. Supervisor: U. Scharler. |
+| ![](imaPicture_Svenja.png.png)    | Svenja Burth. MSc candidate. Zonal and seasonal dynamics of zooplankton community structure along the River-Ocean-Continuum of the uThukela River. Supervisor: U. Scharler, G. Juma. |
+                                        |
+
 
 ## Past postgraduate students/post-docs:
 
