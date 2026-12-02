@@ -1,0 +1,19 @@
+---
+title: "Network Construction"
+date: "01/12/2023"
+---
+
+**Check out our latest R package on CRAN.**
+[FlowCAr](https://cran.r-project.org/src/contrib/Archive/FlowCAr/): Flow Network Construction and Analysis
+
+Creates a list of possible networks solved using 'LIM' (Linear Inverse Modelling), assesses their plausibility with respect to input data, and restructures this list to read into the R package 'enaR' for network analysis. 
+
+---
+title: "Network Construction"
+date: "01/12/2023"
+---
+
+**Check out our latest R package on github**
+[autoLIMR](https://github.com/gemmagerber/autoLIMR): Automated Translation of Network Data into Declaration Files Compatible with LIM and limSolve
+
+Facilitates the inclusion of data uncertainty in ecological models by automating construction of input files from network data, directly compatible with R packages LIM and limSolve, calculating multiple plausible network configuration using linear inverse modelling and Markov Chain Monte Carlo (LIM-MCMC), and evaluating model quality using several visual and statistical MCMC convergence diagnostics.
