@@ -1,5 +1,5 @@
 ---
-title: "Postgrad NEWS"
+title: "Lab NEWS"
 date: "2/12/2026"
 ---
 
