@@ -17,3 +17,5 @@ date: "01/12/2023"
 [autoLIMR](https://github.com/gemmagerber/autoLIMR): Automated Translation of Network Data into Declaration Files Compatible with LIM and limSolve
 
 Facilitates the inclusion of data uncertainty in ecological models by automating construction of input files from network data, directly compatible with R packages LIM and limSolve, calculating multiple plausible network configuration using linear inverse modelling and Markov Chain Monte Carlo (LIM-MCMC), and evaluating model quality using several visual and statistical MCMC convergence diagnostics.
+
+Publication: Gerber, G., Brooker, B., Scharler, U.M., 2023. Automated workflow for incorporation and evaluation of data uncertainty in ecological networks with autoLIMR. Ecol. Inform. 78, 102375. https://doi.org/10.1016/j.ecoinf.2023.102375
