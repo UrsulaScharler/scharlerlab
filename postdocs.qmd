@@ -2,21 +2,6 @@
   title: "Postgraduate students and post-docs"
 ---
 
-We currently work on projects related to:
-
--   ecosystem modelling and metrics
-
--   ecological network analysis
-
--   resilience and biodiversity in ecosystems
-
--   biodiversity-ecosystem function
-
--   estuarine and nearshore marine systems
-
--   socio-economic networks
-
-If you are interested in any of the above topics, contact us. Please note this is not equivalent to a bursary offer.
 
 ## Current Lab members:
 
