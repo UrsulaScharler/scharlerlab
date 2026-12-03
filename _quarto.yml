@@ -22,7 +22,7 @@ website:
       - section: "Main Menu"
         contents:
           - index.qmd
-          #- about.qmd
+          - about.qmd
           - postdocs.qmd
       - section: "External links"
         contents:

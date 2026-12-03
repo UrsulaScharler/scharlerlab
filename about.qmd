@@ -1,9 +1,20 @@
 ---
-title: "About"
+title: "Current Research"
 ---
 
-About this site
+We currently work on projects related to:
 
-```{r}
-1 + 1
-```
+-   [ecosystem modelling and metrics](emm.qmd)
+
+-   [ecological network analysis](ena.qmd)
+
+-   [resilience and biodiversity in ecosystems](rbe.qmd)
+
+-   [biodiversity-ecosystem function](bef.qmd)
+
+-   [estuarine and nearshore marine systems](systems.qmd)
+
+-   [socio-economic networks](networks.qmd)
+
+If you are interested in any of the above topics, contact us. Please note this is not equivalent to a bursary offer.
+
