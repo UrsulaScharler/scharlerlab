@@ -1,6 +1,6 @@
 ---
 title: "Network Construction"
-date: "01/12/2023"
+date: "12/02/2026"
 ---
 
 **Check out our latest R package on CRAN.**
@@ -8,10 +8,6 @@ date: "01/12/2023"
 
 Creates a list of possible networks solved using 'LIM' (Linear Inverse Modelling), assesses their plausibility with respect to input data, and restructures this list to read into the R package 'enaR' for network analysis. 
 
----
-title: "Network Construction"
-date: "01/12/2023"
----
 
 **Check out our latest R package on github**
 [autoLIMR](https://github.com/gemmagerber/autoLIMR): Automated Translation of Network Data into Declaration Files Compatible with LIM and limSolve
