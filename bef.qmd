@@ -3,3 +3,6 @@ title: "Biodiversity-Ecosystem Function"
 format: html
 ---
 
+This refers to the relationship between the variety of life in an area and how it drives the biological, chemical, and physical processes that keep an ecosystem functioning.
+
+Our lab mainly focusses on lower trophic levels like detritus, primary producers and primary consumers that drive the upward flow of energy in the food web.

@@ -24,7 +24,6 @@ website:
           - index.qmd
           - about.qmd
           - postdocs.qmd
-          - Current research.qmd
       - section: "Lab Posts"
         contents: 
         - lab_news.qmd

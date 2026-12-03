@@ -3,3 +3,6 @@ title: "Resilience & Biodiversity in Ecosystems"
 format: html
 ---
 
+Biodiversity within ecosystems refers to the variety of living organisms within the system. Resilience within these systems is the ability of the system to maintain or preserve its original state (i.e. biodiversity) in the face of perturbations or stressors.
+
+In our lab we mostly focus on estuarine and marine nearshore ecosystems along the east coast of South Africa.

@@ -3,3 +3,6 @@ title: "Ecosystem Modelling & Metrics"
 format: html
 ---
 
+Ecosystem modelling is defined as a method that incorporates all biotic and abiotic components of an ecosystem, facilitating the understanding of complex food web processes and ecosystem functioning influenced by indirect and direct trophic interactions. It is data-intensive and requires knowledge of the life history of various functional groups within the system.
+
+We have worked with models such as Ecosim with Ecopath and Vensim software. Mostly but not limited to data derived from systems along the South African east coast.

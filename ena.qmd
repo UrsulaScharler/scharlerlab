@@ -3,3 +3,4 @@ title: "Ecological Network Analysis"
 format: html
 ---
 
+Ecological network analysis (ENA) as described by Fath et al. 2007: "is a systems-oriented methodology to analyze within system interactions used to identify holistic properties that are otherwise not evident from the direct observations. Like any analysis technique, the accuracy of the results is as good as the data available, but the additional challenge is that the data need to characterize an entire ecosystem's flows and storages. Thus, data requirements are substantial. As a result, there have, in fact, not been a significant number of network models constructed and development of the network analysis methodology has progressed largely within the purview of a few established models".
