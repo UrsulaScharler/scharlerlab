@@ -24,15 +24,9 @@ website:
           - index.qmd
           #- about.qmd
           - postdocs.qmd
-      - section: "External links"
-        contents:
-          - href: http://scholar.google.co.uk/citations?user=EKvYLisAAAAJ&hl=en
-            text: Google Scholar
-          - href: https://www.researchgate.net/profile/Ursula_Scharler
-            text: Researchgate
+          - Current research.qmd
       - section: "Lab Posts"
         contents: 
-        - Global_change_estuaries.qmd
         - lab_news.qmd
         - latest_publications.qmd
         - NetworkConstruction.qmd
