@@ -1,5 +1,5 @@
 ---
-title: "Photo Gallery"
+title: "Photo Galery"
 date: "01/12/2023"
 ---
 
